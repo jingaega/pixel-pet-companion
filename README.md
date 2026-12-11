@@ -1,21 +1,23 @@
-# Pixel Pet Companion (Flutter, modular, offline-only)
+# Pixel Pet Companion
 
-An experimental tiny pixel pet you can feed, pet, play with, and put to sleep. 
+An offline Flutter app for caring for a virtual pet. Feed it, play with it, or put it to sleep. Its state persists locally between sessions.
 
-## Highlights
-- Modular **feature-first** foldering: `core/`, `features/pet/`, `theme/`
-- `PetController` with Provider (`ChangeNotifier`) for state
-- `LocalStore` for persistence, `TickerService` for time-based updates
-- Pixel sprite built with `CustomPaint` — **no image assets**
-- Clear separation of **model / state / view / widgets**
+## Implementation
 
-## Run
-```bash
+- `PetController` uses Provider and `ChangeNotifier` to manage pet state.
+- `LocalStore` persists state using `shared_preferences`, and `TickerService` handles time-based updates.
+- The pet sprite is drawn with Flutter's `CustomPaint`.
+- Code is organized into `core/`, `features/pet/`, and `theme/`.
+
+## Run locally
+
+With Flutter installed and a device or emulator available:
+
+```sh
 flutter pub get
 flutter run
 ```
-or use emulator
 
 ## Preview
 
-![alt text](https://github.com/jingaega/pixel-pet-companion/blob/master/img.png?raw=true)<br/>
+![Pixel Pet Companion app screenshot](img.png)
