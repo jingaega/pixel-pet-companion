@@ -11,12 +11,14 @@ An offline Flutter app for caring for a virtual pet. Feed it, play with it, or p
 
 ## Run locally
 
-With Flutter installed and a device or emulator available:
+The repository includes Android platform files. With Flutter installed, start an Android emulator or connect a device:
 
 ```sh
 flutter pub get
 flutter run
 ```
+
+Run the local storage test with `flutter test`.
 
 ## Preview
 
